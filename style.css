@@ -1,0 +1,657 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+button,
+li {
+    cursor: pointer;
+}
+
+.cafe {
+    height: 100vh;
+    background: url(./img/DSC_0052-scaled.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border-radius: 20px;
+
+}
+
+#click,
+header label {
+    display: none;
+}
+
+header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul li:nth-child(6) button {
+    background-color: transparent;
+    border: solid 1px white;
+    border-radius: 20px;
+    color: #fff;
+    padding: 8px;
+}
+
+nav ul li:nth-child(1) {
+    color: orange;
+}
+
+.head {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #000;
+}
+
+.head h5 {
+    color: orange;
+    line-height: 20px;
+
+}
+
+.head h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+main p {
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+main h4 {
+    color: orangered;
+}
+
+.story {
+    background-color: transparent;
+    border: 0px solid;
+    border-radius: 20px;
+    color: #fff;
+    padding: 10px;
+    margin-left: 30px;
+}
+
+.card {
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(230deg);
+    border-radius: 20px;
+}
+
+.menu {
+    background-color: transparent;
+    border: 1px solid orange;
+    border-radius: 20px;
+    color: #fff;
+    padding: 10px;
+    margin-left: 20px;
+    background-color: rgb(238, 99, 48);
+}
+
+.meet {
+    background-color: rgb(58, 58, 31);
+    height: 80vh;
+}
+
+.people img {
+    width: 300px;
+    height: 400px;
+    border-radius: 30px;
+    margin: 50px;
+}
+
+.people figure {
+    display: flex;
+    color: #fff;
+    align-items: center;
+    line-height: 40px;
+}
+
+.people button {
+    border-radius: 20px;
+    padding: 12px;
+    background: transparent;
+    border: #fff solid 1px;
+    color: #fff;
+    margin-top: 30px;
+}
+
+.color p {
+    color: orangered;
+}
+
+.people figcaption p {
+    width: 50%;
+    font-size: 1.3em;
+}
+
+.people figcaption h1 {
+    font-size: 3em;
+}
+
+.people figcaption h5 {
+    font-size: 1.2em;
+}
+
+.creative {
+    background-color: orange;
+    padding: 20px;
+    position: relative;
+}
+
+.creative h5 {
+    font-size: 1.5em;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.creative h1 {
+    color: #fff;
+    font-size: 2.9em;
+    text-align: center;
+}
+
+.creative h2 {
+    font-size: 1em;
+    color: #fff;
+    text-align: center;
+}
+
+.meet-people {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.creative figure {
+    display: flex;
+    border-radius: 40px;
+    overflow: hidden;
+    height: 50vh;
+    position: relative;
+}
+
+.creative figure figcaption {
+    position: absolute;
+    top: 250px;
+    color: white;
+    margin-left: 5px;
+    line-height: 30px;
+    z-index: 1000;
+}
+
+.creative figcaption span:nth-child(1) {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.creative figcaption span:nth-child(2) {
+    margin-left: 30px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: 1px solid orange;
+    padding: 5px;
+    border-radius: 20px;
+    background-color: orange;
+}
+
+.menu-card {
+    height: 100vh;
+    background: url(./img/v2-l0xdp-cqaon.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px;
+}
+
+.menu-card form {
+    display: flex;
+    justify-content: center;
+    gap: 7vh;
+}
+
+fieldset {
+    height: 82vh;
+    width: 42%;
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.7);
+    margin-top: 8vh;
+    border-radius: 20px;
+    border: none;
+    padding: 30px;
+    position: relative;
+}
+
+fieldset .menu-item {
+    text-align: center;
+    color: #fff;
+}
+
+fieldset div {
+    color: #fff;
+    line-height: 6vh;
+}
+
+fieldset div span:nth-child(1) {
+    font-size: 1.3em;
+}
+
+fieldset div span:nth-child(2) {
+    color: orange;
+    position: absolute;
+    right: 30px;
+}
+
+fieldset div p {
+    color: rgb(134, 132, 132);
+}
+
+fieldset div hr {
+    border-color: rgb(134, 132, 132);
+}
+
+fieldset div button {
+    margin-left: 2vh;
+    padding: 4px;
+    border-radius: 10px;
+    border: 1px solid orange;
+    background-color: orange;
+    color: #fff;
+}
+
+fieldset div strike {
+    color: #fff;
+}
+
+.reviews {
+    background-color: brown;
+    height: 140vh;
+    padding: 50px;
+    color: #fff;
+    border: solid black;
+}
+ .customer{
+    text-align: center;
+ }
+
+.service {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+
+.service .img-container > img{
+    width: 650px;
+    height: 100px;
+}
+
+.service .vertical-line,
+.service .circle-two {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.service .vertical-line {
+    border: solid #fff;
+    height: 100%;
+}
+
+.service .circle-one {
+    top: 10%;
+    background: #fff;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    outline: solid 5px brown;
+}
+
+.reviews {
+    background-color: brown;
+    height: auto;
+    padding: 50px;
+    color: white;
+}
+
+.customer {
+    text-align: center;
+}
+
+.service {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+}
+
+
+.service figure {
+    border: solid white;
+    width: 45%;
+    overflow: hidden;
+    position: relative;
+    border-radius: 20px;
+}
+
+.service .img-container .logo{
+    position: absolute;
+    top: 20%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+}
+
+.service .img-container .logo .logo-container{
+    overflow: hidden;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.service .review h2 {
+    font-size: 1.2em;
+
+}
+.service figure figcaption p{
+    padding: 10px;
+}
+
+.service figcaption .home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+.service figure:nth-child(2) {
+    margin-left: 100vh;
+}
+
+.service .customer-two {
+    width: 100%;
+}
+.service .customer-two figure{
+    float: right;
+
+}
+
+.service .vertical-line,
+.circle-one {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.service .vertical-line {
+    border: solid #fff;
+    height: 100%;
+
+}
+
+.service .circle-one {
+    top: 10%;
+    background: #fff;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    outline: solid 5px brown;
+}
+
+.service .vertical-line,
+.circle-two {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+.service .circle-two {
+    top: 38%;
+    background: #fff;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    outline: solid 5px brown;
+
+}
+
+.service .vertical-line,
+.service .circle-three {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.service .circle-three {
+    top: 70%;
+    background: #fff;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    outline: solid 5px brown;
+}
+ .contact{
+    background:  linear-gradient(transparent, rgb(255, 140, 0)), url(./img/chill-jazz-coffee-thumbnai.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 30px;
+    position: relative;
+    height: fit-content;
+    line-height: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+
+}
+.contact h6{
+    font-size: 1.3em;
+    line-height: 30px;
+}
+.contact h1{
+    font-size: 2.8em;
+}
+
+.contact form{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+ .contact form .name-email{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+    
+.contact form input{
+    width: 200px;
+    height: 5vh;
+    border: none;
+    background: transparent;
+    outline: solid 1px #fff;
+    color: #fff;
+    border-radius: 5px;
+    padding: 0 10px;
+}
+.contact .input-email{
+    position: absolute;
+    left: 50vh;
+}
+.contact .message{
+    line-height: 50px;
+}
+.message textarea{
+    width: 500px;
+    height: 50px;
+    border-radius: 10px;
+    background: transparent;
+    border-color: #fff;
+}
+
+     .contact button{
+        width: 25%;
+        margin-left: 27vh;
+        padding: 7px;
+        border: 1px solid orange;
+        background-color: orange;
+        border-radius: 10px;
+        color: white;
+        font-weight: bold; 
+
+    }
+    .contact .address{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+
+    }
+    
+@media (max-width: 1200px) {
+    .meet-people{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .sevice .customer-two{
+        margin-left: 0;
+    }
+}
+
+@media (max-width:992px) {
+    nav {
+        position: absolute;
+        left: -93vh;
+        top: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 10px;
+        margin-top: 10px;
+        width: 200px;
+        border-radius: 20px;
+        transition: left 1s ease;
+        z-index: 1000;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 30px !important;
+    }
+
+    label {
+        display: flex;
+    }
+
+    #click:checked~nav {
+        left: 0;
+    }
+
+    .meet {
+        height: fit-content;
+        padding: 10px;
+    }
+
+    .meet .people figure {
+        flex-direction: column;
+    }
+
+    .meet-people{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .menu-card{
+        height: fit-content;
+    }
+    fieldset{
+        height: fit-content;
+        
+    }
+    .menu-card form{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .meet-people{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .cafe main .card {
+        transform: translate(-50%, -50%) rotate(0deg);
+        width: 300px;
+        height: 350px;
+    }
+
+    .meet .people figure img {
+        width: 300px;
+    }
+    .service .customer-two figure{
+    float: left;
+}
+.service .vertical-line, .circle-three, .circle-one, .circle-two {
+    display: none;
+}
+.service figure {
+    width: 85%;
+
+}
+.service .img-container .logo{
+    left: 35%;
+}
+.contact form input{
+    width: 100px;
+}
+.contact button{
+    margin-left: 15vh;
+}
+.message textarea{
+    width: 270px;
+}
+.contact .input-email{
+    left: 30vh;
+}
+.contact .address{
+        grid-template-columns: repeat(1,1fr);
+
+    }
+}
+ 
